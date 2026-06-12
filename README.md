@@ -15,7 +15,7 @@ No build. No dependencies. No server. **Open `index.html` and drag sliders.**
 - **💾 Save config** downloads `sun-rotation-config.json`; **⧉ Copy** puts it on your clipboard.
 - The exported config is the **contract** you hand to whoever builds the final asset.
 
-▶︎ **Live demo:** enable GitHub Pages on this repo → `https://<user>.github.io/sun-rotation-tuner/`
+▶︎ **Live demo:** enable GitHub Pages on this repo → `https://manvendrakumar-hub.github.io/sun-rotation-tuner/`
 
 ---
 
@@ -100,7 +100,7 @@ Any "X tuner" is the same skeleton — swap the engine:
 4. **Wire sliders** — `input.addEventListener('input', e => { state.x = +e.target.value; })`. The loop picks it up next frame.
 5. **`currentConfig()` + Save/Copy** — serialize the state to JSON; download via a `Blob` + `<a download>`, and `navigator.clipboard.writeText`.
 6. **Self-contained** — embed any images as `data:` URIs so the file works offline and is one drag-and-drop artifact.
-7. **Determinism (if you'll render it)** — see the [Confetti tuner](https://github.com/) for seeded RNG + fixed timestep so a frame-by-frame render is reproducible.
+7. **Determinism (if you'll render it)** — see the [Confetti tuner](https://github.com/manvendrakumar-hub/confetti-tuner) for seeded RNG + fixed timestep so a frame-by-frame render is reproducible.
 
 That's the whole pattern. The hard part is never the UI — it's the engine and the gotchas below.
 
