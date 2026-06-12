@@ -1,0 +1,47 @@
+{
+  "canvas": {
+    "w": 540,
+    "h": 706,
+    "fps": 60,
+    "frames": 294,
+    "durationSec": 4.9
+  },
+  "rays": {
+    "style": "conic",
+    "count": 12,
+    "edgeSoftnessPct": 0,
+    "source": "Figma 'Sun bg' — 12 wedges @ 30deg, white-on-transparent over gradient",
+    "convergence": "centre (50%,50%)",
+    "scalePct": 86,
+    "offsetX": 0,
+    "offsetY": -8,
+    "opacityPct": 3
+  },
+  "rotation": {
+    "mode": "continuous",
+    "startDeg": 90,
+    "endDeg": 273,
+    "easing": "linear",
+    "spinDegPerSec": 15,
+    "loopInfinite": true
+  },
+  "background": {
+    "show": true,
+    "type": "linear-gradient",
+    "angleDeg": 59.3,
+    "stops": [
+      { "color": "#023a9b", "pos": 19.973 },
+      { "color": "#386bc6", "pos": 70.37 }
+    ]
+  },
+  "endFade": {
+    "enabled": false,
+    "startFrame": 150,
+    "endFrame": 180
+  },
+  "playback": {
+    "speed": 1,
+    "loop": false
+  },
+  "savedAt": "2026-06-12T08:49:30.510Z"
+}
